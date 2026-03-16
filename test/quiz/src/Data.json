@@ -1,0 +1,17 @@
+[
+    {
+        "question":"what is full form of ROM?",
+        "options":["random access memory","read only memory","read original memory"],
+        "answer":"read only memory"
+    },
+    {
+        "question":"what is full of ips?",
+        "options":["indian police service","indian pilot service"],
+        "answer":"indian police service"
+    },
+    {
+        "question":"date of republic day?",
+        "options":["23","12","34","26"],
+        "answer":"26"
+    }
+]
